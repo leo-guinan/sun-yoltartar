@@ -1,0 +1,382 @@
+{
+  "id": "sun-yoltartar",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@yoltartar Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_6612cde2280c",
+    "display_name": "yoltartar",
+    "user_id": "@yoltartar",
+    "description": "Community Archive-derived proof-of-search sun for @yoltartar.",
+    "document_count": 5124,
+    "word_count": 143286,
+    "active_days": 570,
+    "emissions": [
+      "Not_A_Hot_Girl",
+      "Think",
+      "Don",
+      "Way",
+      "Good",
+      "Could"
+    ],
+    "generated_at": "2026-06-28T14:46:16.581237+00:00",
+    "color": "#f59e0b",
+    "mass": 11.873
+  },
+  "planets": [
+    {
+      "id": "planet_4aaeb33da7e0",
+      "name": "Not_A_Hot_Girl",
+      "summary": "Archive cluster around not_a_hot_girl: 3844 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "not_a_hot_girl",
+        "yeah",
+        "richdecibels",
+        "giray_arat",
+        "which"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1411c4fe5076",
+          "title": "Not_A_Hot_Girl receipt from 2023-12-27",
+          "excerpt": "\"i'm broken\", \"there's something wrong with me\" adopts the frame of society not being able to make use of me: i am a tool\n\n\"i'm in pain\", \"my life is challenging\" adopts the frame of my own lived experience being important: i am a being",
+          "source_document_id": "1740058226908176857",
+          "timestamp": "2023-12-27T17:13:04+00:00",
+          "url": "https://x.com/yoltartar/status/1740058226908176857",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: not_a_hot_girl, yeah, richdecibels, giray_arat."
+        },
+        {
+          "id": "art_f57ba90b05ba",
+          "title": "Not_A_Hot_Girl receipt from 2024-03-12",
+          "excerpt": "https://t.co/jaervMTtlP",
+          "source_document_id": "1767644121915851023",
+          "timestamp": "2024-03-12T20:09:34+00:00",
+          "url": "https://x.com/yoltartar/status/1767644121915851023",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: not_a_hot_girl, yeah, richdecibels, giray_arat."
+        },
+        {
+          "id": "art_1cdd55717382",
+          "title": "Not_A_Hot_Girl receipt from 2023-12-24",
+          "excerpt": "broke: searching the earth for your ideal partner\n\nwoke: turning yourself into an ideal partner\n\nbespoke: becoming the kind of person whose presence makes others more and more ideal for you",
+          "source_document_id": "1738928805723427176",
+          "timestamp": "2023-12-24T14:25:09+00:00",
+          "url": "https://x.com/yoltartar/status/1738928805723427176",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: not_a_hot_girl, yeah, richdecibels, giray_arat."
+        },
+        {
+          "id": "art_7d59e01eaa18",
+          "title": "Not_A_Hot_Girl receipt from 2024-02-28",
+          "excerpt": "if your understanding of people doesn't make you love them more, then you're only pretending to understand them",
+          "source_document_id": "1762629080166662225",
+          "timestamp": "2024-02-28T00:01:35+00:00",
+          "url": "https://x.com/yoltartar/status/1762629080166662225",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: not_a_hot_girl, yeah, richdecibels, giray_arat."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a83ee6f4107e",
+      "proof_score": 1,
+      "mass": 34.412,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_0906add19778",
+      "name": "Think",
+      "summary": "Archive cluster around think: 437 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "don",
+        "could",
+        "way",
+        "might"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1699d0dff305",
+          "title": "Think receipt from 2024-06-21",
+          "excerpt": "dating is such a weird ritual, like the best way we can think of to test out a potential mate is to see how good they are at having dinner with a stranger?",
+          "source_document_id": "1804144982908895276",
+          "timestamp": "2024-06-21T13:30:57+00:00",
+          "url": "https://x.com/yoltartar/status/1804144982908895276",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, could, way."
+        },
+        {
+          "id": "art_807e47a9f4cd",
+          "title": "Think receipt from 2024-05-22",
+          "excerpt": "so i've been to 8 tpot camps in the last year (one of which i co-organized) and i think i'm about done\n\nat my last two camps, Caulicamp and JessCamp3, i felt passive, listless, and low-energy, present but not wanting to participate much, and been trying to figure out why\n\nit's a",
+          "source_document_id": "1793284516171174193",
+          "timestamp": "2024-05-22T14:15:20+00:00",
+          "url": "https://x.com/yoltartar/status/1793284516171174193",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, could, way."
+        },
+        {
+          "id": "art_cb60d1f48fbb",
+          "title": "Think receipt from 2024-05-22",
+          "excerpt": "i woke up yesterday in London at 05:25, just before my alarm would have gone off, and the malaise i'd been feeling had lifted, and was entirely gone by the time i landed back in North Carolina\n\ni think my body just wanted to be at home, i am now a homebody",
+          "source_document_id": "1793284520742998162",
+          "timestamp": "2024-05-22T14:15:22+00:00",
+          "url": "https://x.com/yoltartar/status/1793284520742998162",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, could, way."
+        },
+        {
+          "id": "art_b8f65deaf550",
+          "title": "Think receipt from 2024-03-10",
+          "excerpt": "@sedatesnail maybe \"smart\" people don't consider this possibility because they're so afraid of looking dumb, but if you're paid millions purely on the basis of how skillfully you can move a ball down a field, who really cares if people think you're stupid",
+          "source_document_id": "1766959097356988533",
+          "timestamp": "2024-03-10T22:47:31+00:00",
+          "url": "https://x.com/yoltartar/status/1766959097356988533",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, don, could, way."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_95c49e45e319",
+      "proof_score": 0.958,
+      "mass": 29.144,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_c4c1386d0db5",
+      "name": "Don",
+      "summary": "Archive cluster around don: 252 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "need",
+        "good"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c61b35ad771b",
+          "title": "Don receipt from 2023-08-05",
+          "excerpt": "How to Avoid Magic: Mantras for Muggles\n\n1. \"it's just a coincidence\" - this spell will ward off any magic that might be happening around you\n\nif you don't see it, it isn't there",
+          "source_document_id": "1687818105198661633",
+          "timestamp": "2023-08-05T13:29:29+00:00",
+          "url": "https://x.com/yoltartar/status/1687818105198661633",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_9bc74d411c0e",
+          "title": "Don receipt from 2024-03-20",
+          "excerpt": "like Bryan Johnson, i follow an algorithm to tell me what to eat and when to sleep, the difference is that mine runs on wetware, and i don't believe anything running outside my body can outperform it\n\ni can explain why (using bio/engineering principles, not woo :) https://t.co/SIN02XlICf",
+          "source_document_id": "1770517343296184694",
+          "timestamp": "2024-03-20T18:26:43+00:00",
+          "url": "https://x.com/yoltartar/status/1770517343296184694",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_5fcc04326a49",
+          "title": "Don receipt from 2024-01-20",
+          "excerpt": "Turkish has a lovely call and response for welcoming someone:\n\nhost: hoş geldiniz (pleasantly you have come)\nguest: hoşbulduk (pleasantly we have found)\n\nshowing each other respect, gratitude, &amp; kindness knits up the social fabric, and i can do it anywhere, even if others don't",
+          "source_document_id": "1748647876857680026",
+          "timestamp": "2024-01-20T10:05:16+00:00",
+          "url": "https://x.com/yoltartar/status/1748647876857680026",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        },
+        {
+          "id": "art_f458e9cc2a3c",
+          "title": "Don receipt from 2024-06-12",
+          "excerpt": "i don't need therapy, workouts, meditation, entertainment, or sauna time when i'm digging holes\n\ni wonder if useful, self-directed, embodied labor is an important component of the good life that industrialized culture has mostly automated out of existence https://t.co/GfK0QP17eb",
+          "source_document_id": "1800908400123162658",
+          "timestamp": "2024-06-12T15:09:56+00:00",
+          "url": "https://x.com/yoltartar/status/1800908400123162658",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, need."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_4ed5554aa21f",
+      "proof_score": 0.903,
+      "mass": 27.507,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_340e7ef99e25",
+      "name": "Way",
+      "summary": "Archive cluster around way: 218 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "way",
+        "might",
+        "could",
+        "maybe",
+        "need"
+      ],
+      "artifacts": [
+        {
+          "id": "art_92fd3026328f",
+          "title": "Way receipt from 2024-03-10",
+          "excerpt": "the high iq guy asking the questions is too dumb to realize he's being given the brush-off\n\nthe questioner already believes the convict is stupid, and letting him believe this has no downside and is in fact the easiest way to get him to give up and f*** off https://t.co/Xxth0rHHw3",
+          "source_document_id": "1766905891616370980",
+          "timestamp": "2024-03-10T19:16:06+00:00",
+          "url": "https://x.com/yoltartar/status/1766905891616370980",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, might, could, maybe."
+        },
+        {
+          "id": "art_b356ebe353cc",
+          "title": "Way receipt from 2023-10-02",
+          "excerpt": "thinking about friends whose lives and connections got way richer, and it's usually from one or more of:\n\n- an abundance of free time\n- physical discomfort or hardship\n- processing big grief\n- leaving a bad situation\n- psychedelics\n- falling in love\n- having children\n\nwhat else?",
+          "source_document_id": "1708818638290006502",
+          "timestamp": "2023-10-02T12:18:06+00:00",
+          "url": "https://x.com/yoltartar/status/1708818638290006502",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, might, could, maybe."
+        },
+        {
+          "id": "art_58c5f8626bc7",
+          "title": "Way receipt from 2024-01-20",
+          "excerpt": "4. How to Nourish My Dreams\n\nmy Turkish friends tell me about things they're going to do, that call to their hearts, even when their dreams are clearly unrealistic\n\nthis made me realize how i'd been killing my own dreams at birth because i couldn't see a way to fulfil them\n\nwhy?",
+          "source_document_id": "1748647886085062740",
+          "timestamp": "2024-01-20T10:05:19+00:00",
+          "url": "https://x.com/yoltartar/status/1748647886085062740",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, might, could, maybe."
+        },
+        {
+          "id": "art_b6e55c1a80c0",
+          "title": "Way receipt from 2024-01-20",
+          "excerpt": "2. Commerce Can Be Beautiful\n\nit's impossible to miss in any Turkish market: the way the goods are arranged is often incredibly artistic, because the sellers appreciate beauty and they want you to appreciate it too, to take a sensual pleasure in shopping\n\nnot sure which",
+          "source_document_id": "1748647837913457020",
+          "timestamp": "2024-01-20T10:05:07+00:00",
+          "url": "https://x.com/yoltartar/status/1748647837913457020",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, might, could, maybe."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7f2023bb5f10",
+      "proof_score": 0.889,
+      "mass": 27.267,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_02d3a2881a97",
+      "name": "Good",
+      "summary": "Archive cluster around good: 201 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "really",
+        "only",
+        "too",
+        "sonikudzu"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f8b472652ab5",
+          "title": "Good receipt from 2024-03-10",
+          "excerpt": "the convict's experience of life is cops and teachers asking irrelevant questions that are never going to result in a good outcome for him\n\nauthorities already believe he's dumb/bad/worthless, why put in all the effort required to prove them wrong when the deck is stacked anyway",
+          "source_document_id": "1766905894455886107",
+          "timestamp": "2024-03-10T19:16:07+00:00",
+          "url": "https://x.com/yoltartar/status/1766905894455886107",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, only, too."
+        },
+        {
+          "id": "art_df21c693d944",
+          "title": "Good receipt from 2024-06-21",
+          "excerpt": "@trackpadfollies what if that was the only thing they were good at?\n\nand also pretty soon you won't be strangers anymore",
+          "source_document_id": "1804151123038687715",
+          "timestamp": "2024-06-21T13:55:21+00:00",
+          "url": "https://x.com/yoltartar/status/1804151123038687715",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, only, too."
+        },
+        {
+          "id": "art_2a2e3fd9c9dc",
+          "title": "Good receipt from 2024-02-04",
+          "excerpt": "Good morning, and welcome to Deschooling 101: Understanding Your School Trauma. You'll find a copy of the syllabus on your desk; on the first page are listed the textbooks you'll need if you haven't bought them yet. There will be four papers and two exams, the midterm and the",
+          "source_document_id": "1754266146109591869",
+          "timestamp": "2024-02-04T22:10:16+00:00",
+          "url": "https://x.com/yoltartar/status/1754266146109591869",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, only, too."
+        },
+        {
+          "id": "art_bab68ce8990a",
+          "title": "Good receipt from 2024-09-20",
+          "excerpt": "could explain a lot:\n- atomized nuclear families lead to feelings of deep unease\n- more money improves feelings of well-being up to a point, but still precarious because you'll be abandoned if you ever become poor\n- conflict feels dangerous\n- like-minded irl gatherings feel good",
+          "source_document_id": "1837137394232889681",
+          "timestamp": "2024-09-20T14:31:01+00:00",
+          "url": "https://x.com/yoltartar/status/1837137394232889681",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, only, too."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_72a3c0b715dc",
+      "proof_score": 0.881,
+      "mass": 26.182,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_4d4af6ad1da5",
+      "name": "Could",
+      "summary": "Archive cluster around could: 172 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "could",
+        "maybe",
+        "any",
+        "something",
+        "which"
+      ],
+      "artifacts": [
+        {
+          "id": "art_03ea07daecdd",
+          "title": "Could receipt from 2023-09-24",
+          "excerpt": "you meet someone, and for a while the nature of the relationship is ambiguous and the ambiguity is exciting bc it could go anywhere\n\nmaybe someday you come to the conversation \"what are we\" and it's like a train station with two tracks leaving it, marked PLATONIC and ROMANTIC\n1/3 https://t.co/Dk48b6oTSS",
+          "source_document_id": "1705857208817180836",
+          "timestamp": "2023-09-24T08:10:26+00:00",
+          "url": "https://x.com/yoltartar/status/1705857208817180836",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, maybe, any, something."
+        },
+        {
+          "id": "art_d4f3c5f7f7d4",
+          "title": "Could receipt from 2024-03-21",
+          "excerpt": "the futurism i can get behind is one that imagines machines fitting into an ecosystem rather than forcing ecosystems to act like machines\n\nhere's how agricultural robots powered by solar and ai could make poison-free food cheap and ubiquitous while regenerating degraded land: 🧵 https://t.co/Ono2v0fZ8X",
+          "source_document_id": "1770612567708406214",
+          "timestamp": "2024-03-21T00:45:07+00:00",
+          "url": "https://x.com/yoltartar/status/1770612567708406214",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, maybe, any, something."
+        },
+        {
+          "id": "art_79945d753f9e",
+          "title": "Could receipt from 2024-01-14",
+          "excerpt": "either i discovered the secret to amazing s*x and joie de vivre or it's a highly individual fluke, could use some beta testers to figure this out\n\nsimplest form of the instructions is: pay attention to your belly\n\nmore detail to follow, pls try if you feel called and report back",
+          "source_document_id": "1746557125289992616",
+          "timestamp": "2024-01-14T15:37:22+00:00",
+          "url": "https://x.com/yoltartar/status/1746557125289992616",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, maybe, any, something."
+        },
+        {
+          "id": "art_4af9183319d9",
+          "title": "Could receipt from 2024-05-25",
+          "excerpt": "also:\n- Thou Shalt Exert Thyself to Make Number Go Up\n- Heed Thy Teacher, Not Thy Friends\n- Thou Shalt Only Move Thy Body When an Adult Tells Thee How\n- Thou Shalt Spend Thy Lifeblood on Clerical Work any Computer Could Do\n\nthese are the real lessons, the rest is a cover story",
+          "source_document_id": "1794413564238995475",
+          "timestamp": "2024-05-25T17:01:46+00:00",
+          "url": "https://x.com/yoltartar/status/1794413564238995475",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: could, maybe, any, something."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_06bc6284e9d2",
+      "proof_score": 0.865,
+      "mass": 26.226,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
